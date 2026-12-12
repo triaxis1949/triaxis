@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.triaxis.com.tw/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.triaxis.com.tw/</loc>
+    <image:image>
+      <image:loc>https://www.triaxis.com.tw/images/velith-v6/hero-soft-oval.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.triaxis.com.tw/images/velith-v6/soft-bowl.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.triaxis.com.tw/images/velith-v6/broad-helix.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.triaxis.com.tw/images/velith-v6/soft-oval.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.triaxis.com.tw/images/velith-v6/rikyu-grey.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.triaxis.com.tw/images/velith-v6/mineral-white-soft-bowl.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.triaxis.com.tw/images/velith-v6/white-bcsa.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.triaxis.com.tw/images/velith-v6/rufa-sem.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.triaxis.com.tw/images/velith-v6/hybrid-fibres.webp</image:loc>
+    </image:image>
+  </url>
   <url><loc>https://www.triaxis.com.tw/soft-bowl.html</loc></url>
   <url><loc>https://www.triaxis.com.tw/broad-helix.html</loc></url>
   <url><loc>https://www.triaxis.com.tw/rufa.html</loc></url>
