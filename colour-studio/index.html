@@ -36,7 +36,7 @@
 </aside>
 </div>
 </main>
-<footer>VELITH® · TRIAXIS CO., LTD. &nbsp; | &nbsp; Colour Studio planning prototype · Phase 01 Rev B</footer>
+<footer>VELITH® · TRIAXIS CO., LTD. &nbsp; | &nbsp; Colour Studio planning prototype · Phase 01 Rev B.1</footer>
 <script>
 'use strict';
 const forms={
@@ -61,7 +61,7 @@ function text(str,x,y,size=18,col='#30372e',align='left',font='Arial'){ctx.font=
 function dim(x1,y1,x2,y2,label){line(x1,y1,x2,y2);if(y1===y2){line(x1,y1-7,x1,y1+7);line(x2,y2-7,x2,y2+7);text(label,(x1+x2)/2,y1-9,18,'#4c554a','center')}else{line(x1-7,y1,x1+7,y1);line(x2-7,y2,x2+7,y2);ctx.save();ctx.translate(x1-9,(y1+y2)/2);ctx.rotate(-Math.PI/2);text(label,0,0,18,'#4c554a','center');ctx.restore()}}
 function silhouette(x,y,rx,ry,form,depthFactor=.38){
  ctx.beginPath();
- if(form==='so'){const cap=Math.min(rx,ry/depthFactor), straight=Math.max(0,rx-cap);ctx.moveTo(x-straight,y-ry);ctx.lineTo(x+straight,y-ry);ctx.bezierCurveTo(x+rx,y-ry,x+rx,y+ry,x+straight,y+ry);ctx.lineTo(x-straight,y+ry);ctx.bezierCurveTo(x-rx,y+ry,x-rx,y-ry,x-straight,y-ry);ctx.closePath();}
+ if(form==='so'){const cap=Math.min(rx,ry/depthFactor), straight=Math.max(0,rx-cap);ctx.moveTo(x-straight,y-ry);ctx.lineTo(x+straight,y-ry);ctx.ellipse(x+straight,y,cap,ry,0,-Math.PI/2,Math.PI/2);ctx.lineTo(x-straight,y+ry);ctx.ellipse(x-straight,y,cap,ry,0,Math.PI/2,3*Math.PI/2);ctx.closePath();}
  else ctx.ellipse(x,y,Math.max(1,rx),Math.max(1,ry),0,0,Math.PI*2);
 }
 function perspectiveBasin(x,y,w,h,d,hex,form){const ry=d*.19,rx=w/2,base=rx*(form==='sb'?.83:form==='so'?.89:.87),bottom=y+h;
