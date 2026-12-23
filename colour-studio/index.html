@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VELITH® Colour Studio | Design Planning Preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Explore VELITH mineral basin forms, colours and single or double vanity configurations. A preliminary design planning tool for architects and interior designers.">
+<style>
+:root{--paper:#f3f0e9;--ink:#2b302b;--line:#d4d0c6;--muted:#656a60;--accent:#42564a;--white:#fffdf8}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.55 Arial,Helvetica,sans-serif}a{color:inherit}header{border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px max(5vw,20px)}.logo img{width:142px;display:block}.links{display:flex;gap:24px;flex-wrap:wrap;font-size:13px}.links a{text-decoration:none}.links a:hover{text-decoration:underline}main{max-width:1500px;margin:auto;padding:48px max(4vw,20px) 60px}.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:36px;margin-bottom:32px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:0 0 12px}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.12;margin:0}h1{font-size:clamp(38px,5vw,72px);letter-spacing:-2px}h2{font-size:26px}.mast p:last-child{max-width:420px;margin:0;color:var(--muted)}.studio{display:grid;grid-template-columns:minmax(0,1fr) 355px;gap:22px;align-items:start}.stage,.controls,.reference{border:1px solid var(--line);background:var(--white)}.stage{padding:20px}.stage-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:12px}.stage-head small{color:var(--muted)}canvas{display:block;width:100%;height:auto;background:#e9e5dc;border:1px solid var(--line)}.stage-footer{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:16px}.subtle{font-size:12px;color:var(--muted);margin:0}.controls{padding:24px}fieldset{border:0;padding:0;margin:0 0 22px;min-width:0}legend,label{font-size:12px;font-weight:bold;letter-spacing:.5px}legend{margin-bottom:10px}button,input,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink);padding:10px 12px;border-radius:0}button:hover{border-color:var(--accent)}button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:-2px;background:#eaece5}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #7d9079;outline-offset:3px}.forms{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.forms button{font-size:13px;padding:10px 5px}.palette{display:grid;gap:6px}.palette button{display:flex;align-items:center;gap:12px;text-align:left;font-size:13px}.swatch{width:32px;height:32px;border:1px solid #aaa;flex-shrink:0}.options{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.options button{font-size:13px}.dimension{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dimension label{display:block}.dimension input{width:100%;padding:9px;margin-top:6px;border:1px solid var(--line);background:var(--white)}.summary{border-top:1px solid var(--line);padding-top:18px}.summary strong{display:block;font:24px Georgia,serif}.summary p{margin:5px 0}.status{font-size:12px;padding:10px 12px;background:#e9ede6;margin-top:12px}.status.warning{background:#f5e6d4;color:#654420}.primary{background:var(--ink);color:white;border-color:var(--ink);padding:12px 16px}.primary:hover{background:var(--accent)}.reference{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.reference img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#e7e2d8}.reference-copy{padding:24px}.reference-copy p{color:var(--muted)}.reference-copy a{font-size:13px}footer{border-top:1px solid var(--line);padding:24px 5%;color:var(--muted);font-size:12px}noscript{display:block;padding:15px;background:#f5e6d4}
+@media(max-width:900px){.studio{grid-template-columns:1fr}.controls{grid-row:1}.mast{display:block}.mast p:last-child{margin-top:12px}.forms{max-width:500px}.palette{grid-template-columns:repeat(3,1fr)}.palette button{flex-direction:column;gap:7px;text-align:center}.reference{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){header{padding:18px 20px;flex-wrap:wrap}.links{gap:12px}main{padding-top:30px}.stage{padding:10px}.stage-head{display:block}.controls{padding:18px}.reference{grid-template-columns:1fr}.stage-footer button{width:100%}.palette button{padding:8px 4px;font-size:11px}.mast h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="../"><img src="../images/velith-v6/logo.png" alt="VELITH®"></a><nav class="links" aria-label="Main navigation"><a href="../#collection">Collection</a><a href="../journal/">Journal</a><a href="mailto:jsyang@triaxis.com.tw">Contact</a></nav></header>
+<main>
+<div class="mast"><div><p class="eyebrow">Architectural mineral casting</p><h1>Colour Studio</h1></div><p>Explore form, colour and vanity proportions before developing your interior design proposal.</p></div>
+<noscript>Enable JavaScript to use the interactive planning preview.</noscript>
+<div class="studio">
+<div>
+<section class="stage" aria-label="Design preview">
+<div class="stage-head"><h2>Your vanity study</h2><small>Concept illustration · not a product render</small></div>
+<canvas id="preview" width="1200" height="900" role="img" aria-label="Illustrated elevation and scaled plan view of your selected basin arrangement"></canvas>
+<div class="stage-footer"><p class="subtle">Screen colours are indicative. Specify using physical samples.<br>Check clearances, plumbing and installation with your designer.</p><button type="button" class="primary" id="download">Download concept PNG</button></div>
+</section>
+<section class="reference" aria-label="Product reference"><img id="reference-image" src="../images/velith-v6/soft-bowl.webp" alt="Soft Bowl in Rikyu Grey, concept visualisation"><div class="reference-copy"><p class="eyebrow">Form reference</p><h2 id="reference-title">Soft Bowl</h2><p id="reference-caption">Rikyu Grey · existing concept visualisation. Reference image shows the form, not the currently selected colour.</p><a id="product-link" href="../journal/collection/soft-bowl/">Explore product details →</a></div></section>
+</div>
+<aside class="controls" aria-label="Design options">
+<fieldset><legend>Basin form</legend><div class="forms" data-group="form"><button aria-pressed="true" data-value="sb">Soft Bowl</button><button aria-pressed="false" data-value="bh">Broad Helix</button><button aria-pressed="false" data-value="so">Soft Oval</button></div></fieldset>
+<fieldset><legend>Mineral colour</legend><div class="palette" data-group="colour"><button aria-pressed="false" data-value="white"><span class="swatch" style="background:#e3dac9"></span>Mineral White</button><button aria-pressed="true" data-value="grey"><span class="swatch" style="background:#9c9982"></span>Rikyu Grey</button><button aria-pressed="false" data-value="blush"><span class="swatch" style="background:#c9a08c"></span>Mineral Blush</button></div></fieldset>
+<fieldset><legend>Vanity configuration</legend><div class="options" data-group="count"><button aria-pressed="false" data-value="1">Single basin</button><button aria-pressed="true" data-value="2">Double basin</button></div></fieldset>
+<fieldset><legend>Countertop concept finish</legend><div class="options" data-group="finish"><button aria-pressed="true" data-value="stone">Light stone</button><button aria-pressed="false" data-value="oak">Natural oak</button><button aria-pressed="false" data-value="dark">Charcoal stone</button><button aria-pressed="false" data-value="warm">Warm mineral</button></div></fieldset>
+<fieldset><legend>Countertop dimensions (mm)</legend><div class="dimension"><label>Width<input id="width" type="number" min="400" max="3000" step="10" value="1200"></label><label>Depth<input id="depth" type="number" min="300" max="1000" step="10" value="550"></label></div></fieldset>
+<div class="summary" aria-live="polite"><strong id="selection">Soft Bowl · Rikyu Grey</strong><p id="spec">Ø360 × H110 mm · 2 basins</p><p class="subtle" id="spacing"></p><div class="status" id="status"></div><p class="subtle" style="margin-top:10px">For preliminary layout only; not an installation drawing.</p></div>
+</aside>
+</div>
+</main>
+<footer>VELITH® · TRIAXIS CO., LTD. &nbsp; | &nbsp; Colour Studio planning prototype</footer>
+<script>
+'use strict';
+const forms={
+ sb:{name:'Soft Bowl',w:360,d:360,h:110,rim:5,dim:'Ø360 × H110 mm',slug:'soft-bowl',photo:'soft-bowl.webp'},
+ bh:{name:'Broad Helix',w:380,d:380,h:140,rim:20,dim:'Ø380 × H140 mm',slug:'broad-helix',photo:'broad-helix.webp'},
+ so:{name:'Soft Oval',w:580,d:380,h:120,rim:10,dim:'580 × 380 × H120 mm',slug:'soft-oval',photo:'soft-oval.webp'}
+};
+const colours={white:{name:'Mineral White',hex:'#e3dac9'},grey:{name:'Rikyu Grey',hex:'#9c9982'},blush:{name:'Mineral Blush',hex:'#c9a08c'}};
+const finishes={stone:{name:'Light stone',hex:'#c8c2b4'},oak:{name:'Natural oak',hex:'#a78663'},dark:{name:'Charcoal stone',hex:'#555650'},warm:{name:'Warm mineral',hex:'#ba9f8a'}};
+const model={form:'sb',colour:'grey',count:'2',finish:'stone'};
+const $=id=>document.getElementById(id);
+const cv=$('preview'), ctx=cv.getContext('2d');
+function tone(hex,v){const n=parseInt(hex.slice(1),16),a=[n>>16,(n>>8)&255,n&255].map(x=>Math.max(0,Math.min(255,x+v)));return 'rgb('+a.join(',')+')'}
+function ellipse(x,y,rx,ry,fill,stroke){ctx.beginPath();ctx.ellipse(x,y,Math.max(1,rx),Math.max(1,ry),0,0,Math.PI*2);if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1.5;ctx.stroke()}}
+function line(x,y,x2,y2,col='#6a7065'){ctx.strokeStyle=col;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x2,y2);ctx.stroke()}
+function text(str,x,y,size=18,col='#30372e',align='left',font='Arial'){ctx.font=size+'px '+font;ctx.fillStyle=col;ctx.textAlign=align;ctx.fillText(str,x,y)}
+function dim(x1,y1,x2,y2,label){line(x1,y1,x2,y2);if(y1===y2){line(x1,y1-7,x1,y1+7);line(x2,y2-7,x2,y2+7);text(label,(x1+x2)/2,y1-9,18,'#4c554a','center')}else{line(x1-7,y1,x1+7,y1);line(x2-7,y2,x2+7,y2);ctx.save();ctx.translate(x1-9,(y1+y2)/2);ctx.rotate(-Math.PI/2);text(label,0,0,18,'#4c554a','center');ctx.restore()}}
+function perspectiveBasin(x,y,w,h,d,hex,form){const ry=d*.19,rx=w/2;const bottom=y+h;
+ ellipse(x,bottom+7,rx*.93,ry*.67,'rgba(30,34,29,.16)');
+ const grad=ctx.createLinearGradient(x-rx,y,x+rx,bottom);grad.addColorStop(0,tone(hex,19));grad.addColorStop(.55,hex);grad.addColorStop(1,tone(hex,-38));
+ ctx.beginPath();ctx.moveTo(x-rx,y);ctx.bezierCurveTo(x-rx*.98,bottom+ry*.8,x+rx*.98,bottom+ry*.8,x+rx,y);ctx.closePath();ctx.fillStyle=grad;ctx.fill();
+ if(form==='bh'){ctx.save();ctx.clip();ctx.strokeStyle='rgba(48,43,35,.16)';ctx.lineWidth=4;for(let i=-rx*2;i<rx*2;i+=19){ctx.beginPath();ctx.moveTo(x+i,bottom+ry);ctx.lineTo(x+i+h*.8,y-ry);ctx.stroke()}ctx.restore()}
+ ellipse(x,y,rx,ry,tone(hex,24));ellipse(x,y,Math.max(1,rx*(form==='bh'?.90:.965)),ry*.86,tone(hex,-32));ellipse(x,y+ry*.20,rx*.82,ry*.60,tone(hex,-8));ellipse(x,y+ry*.28,Math.min(13,rx*.12),5,'#b5b7b2','#777d76');
+}
+function inputVal(id,min,max){const input=$(id);let v=input.valueAsNumber;return Number.isFinite(v)?Math.max(min,Math.min(max,v)):Number(input.defaultValue)}
+function draw(){
+ const f=forms[model.form], c=colours[model.colour], finish=finishes[model.finish], n=Number(model.count);
+ const W=inputVal('width',400,3000),D=inputVal('depth',300,1000);
+ const gap=(W-n*f.w)/(n+1), edge=(D-f.d)/2, fits=gap>=0&&edge>=0;
+ $('selection').textContent=f.name+' · '+c.name;$('spec').textContent=f.dim+' · '+n+' basin'+(n===1?'':'s');
+ $('spacing').textContent='Equal horizontal gaps: '+Math.round(gap)+' mm · front/back: '+Math.round(edge)+' mm';
+ $('status').textContent=fits?'The basin footprints fit the entered surface. Verify working space and service clearances.':'The selected basin footprints do not fit. Increase the countertop size or change the arrangement.';
+ $('status').className='status'+(fits?'':' warning');
+ const actual=$('reference-image');if(actual.dataset.form!==model.form){actual.src='../images/velith-v6/'+f.photo;actual.dataset.form=model.form;actual.alt=f.name+' in Rikyu Grey, concept visualisation';$('reference-title').textContent=f.name;$('product-link').href='../journal/collection/'+f.slug+'/'}
+ ctx.fillStyle='#f5f2eb';ctx.fillRect(0,0,1200,900);
+ text('VELITH®',42,49,27);text('COLOUR STUDIO  /  CONCEPT STUDY',1158,48,16,'#626a5e','right');
+ text(f.name+' · '+c.name,42,102,36,'#30372e','left','Georgia');text(n+' basin'+(n===1?'':'s')+'  /  '+finish.name+'  /  '+f.dim,42,135,17,'#626a5e');
+ // Illustration, using proportional basin width and height. The depth is foreshortened for readability.
+ ctx.fillStyle='#ded9ce';ctx.fillRect(42,160,1116,310);ctx.fillStyle='#e8e4d9';ctx.fillRect(42,160,1116,180);
+ const sceneScale=Math.min(1000/W,0.83,155/(f.h+f.d*.19));
+ const tableW=W*sceneScale, startX=600-tableW/2, top=375;
+ ctx.fillStyle=finish.hex;ctx.fillRect(startX,top,tableW,34);ctx.fillStyle=tone(finish.hex,-27);ctx.fillRect(startX,top+34,tableW,60);
+ if(fits){for(let i=0;i<n;i++){const center=startX+(gap+f.w/2+i*(gap+f.w))*sceneScale;perspectiveBasin(center,top-f.h*sceneScale-f.d*sceneScale*.10,f.w*sceneScale,f.h*sceneScale,f.d*sceneScale,c.hex,model.form)}}
+ else{text('Adjust countertop dimensions to fit the basin footprints.',600,265,23,'#654420','center')}
+ text('Illustrative elevation — shape and colour are indicative',600,460,16,'#50574d','center');
+ // Orthographic plan at one common scale in both directions.
+ text('SCALED COUNTERTOP PLAN',42,510,18,'#4c554a');
+ const scale=Math.min(930/W,260/D), tw=W*scale, td=D*scale, x=600-tw/2, y=555+(260-td)/2;
+ ctx.fillStyle=finish.hex;ctx.fillRect(x,y,tw,td);ctx.strokeStyle='#5e655a';ctx.strokeRect(x,y,tw,td);
+ if(fits){for(let i=0;i<n;i++){const center=x+(gap+f.w/2+i*(gap+f.w))*scale,cy=y+td/2,rx=f.w*scale/2,ry=f.d*scale/2;ellipse(center,cy,rx,ry,tone(c.hex,15),'#55594e');ellipse(center,cy,rx-f.rim*scale,ry-f.rim*scale,c.hex,'#7a7c70');ellipse(center,cy,22.5*scale,22.5*scale,'#b8bbb5','#747b70')}}
+ dim(x,y-18,x+tw,y-18,W+' mm');dim(x-24,y,x-24,y+td,D+' mm');
+ text('Preliminary design only. Screen colours are indicative; physical samples govern.',42,851,17,'#50574d');text('Verify clearances, plumbing and installation. Not an installation drawing.',42,878,16,'#50574d');
+ cv.setAttribute('aria-label',f.name+', '+c.name+', '+n+' basin layout on '+W+' by '+D+' millimetre countertop. '+(fits?'Footprints fit.':'Footprints do not fit.'));
+}
+document.querySelectorAll('[data-group]').forEach(group=>group.addEventListener('click',event=>{const btn=event.target.closest('button[data-value]');if(!btn)return;model[group.dataset.group]=btn.dataset.value;group.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));draw()}));
+['width','depth'].forEach(id=>{$(id).addEventListener('input',draw);$(id).addEventListener('change',()=>{const el=$(id);el.value=inputVal(id,Number(el.min),Number(el.max));draw()})});
+$('download').addEventListener('click',()=>{cv.toBlob(blob=>{if(!blob)return;const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='VELITH-concept-'+model.form+'-'+model.colour+'-'+model.count+'.png';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)},'image/png')});
+draw();
+</script>
+</body></html>
