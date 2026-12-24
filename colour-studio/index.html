@@ -10,6 +10,9 @@
 :root{--paper:#f3f0e9;--ink:#2b302b;--line:#d4d0c6;--muted:#656a60;--accent:#42564a;--white:#fffdf8}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.55 Arial,Helvetica,sans-serif}a{color:inherit}header{border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px max(5vw,20px)}.logo img{width:142px;display:block}.links{display:flex;gap:24px;flex-wrap:wrap;font-size:13px}.links a{text-decoration:none}.links a:hover{text-decoration:underline}main{max-width:1500px;margin:auto;padding:48px max(4vw,20px) 60px}.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:36px;margin-bottom:32px}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin:0 0 12px}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.12;margin:0}h1{font-size:clamp(38px,5vw,72px);letter-spacing:-2px}h2{font-size:26px}.mast p:last-child{max-width:420px;margin:0;color:var(--muted)}.studio{display:grid;grid-template-columns:minmax(0,1fr) 355px;gap:22px;align-items:start}.stage,.controls,.reference{border:1px solid var(--line);background:var(--white)}.stage{padding:20px}.stage-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:12px}.stage-head small{color:var(--muted)}canvas{display:block;width:100%;height:auto;background:#e9e5dc;border:1px solid var(--line)}.stage-footer{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:16px}.subtle{font-size:12px;color:var(--muted);margin:0}.controls{padding:24px}fieldset{border:0;padding:0;margin:0 0 22px;min-width:0}legend,label{font-size:12px;font-weight:bold;letter-spacing:.5px}legend{margin-bottom:10px}button,input,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink);padding:10px 12px;border-radius:0}button:hover{border-color:var(--accent)}button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:-2px;background:#eaece5}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #7d9079;outline-offset:3px}.forms{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.forms button{font-size:13px;padding:10px 5px}.palette{display:grid;gap:6px}.palette button{display:flex;align-items:center;gap:12px;text-align:left;font-size:13px}.swatch{width:32px;height:32px;border:1px solid #aaa;flex-shrink:0}.options{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.options button{font-size:13px}.dimension{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dimension label{display:block}.dimension input{width:100%;padding:9px;margin-top:6px;border:1px solid var(--line);background:var(--white)}.summary{border-top:1px solid var(--line);padding-top:18px}.summary strong{display:block;font:24px Georgia,serif}.summary p{margin:5px 0}.status{font-size:12px;padding:10px 12px;background:#e9ede6;margin-top:12px}.status.warning{background:#f5e6d4;color:#654420}.primary{background:var(--ink);color:white;border-color:var(--ink);padding:12px 16px}.primary:hover{background:var(--accent)}.reference{margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.reference img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#e7e2d8}.reference-copy{padding:24px}.reference-copy p{color:var(--muted)}.reference-copy a{font-size:13px}footer{border-top:1px solid var(--line);padding:24px 5%;color:var(--muted);font-size:12px}noscript{display:block;padding:15px;background:#f5e6d4}
 @media(max-width:900px){.studio{grid-template-columns:1fr}.controls{grid-row:1}.mast{display:block}.mast p:last-child{margin-top:12px}.forms{max-width:500px}.palette{grid-template-columns:repeat(3,1fr)}.palette button{flex-direction:column;gap:7px;text-align:center}.reference{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){header{padding:18px 20px;flex-wrap:wrap}.links{gap:12px}main{padding-top:30px}.stage{padding:10px}.stage-head{display:block}.controls{padding:18px}.reference{grid-template-columns:1fr}.stage-footer button{width:100%}.palette button{padding:8px 4px;font-size:11px}.mast h1{letter-spacing:-1px}}
+
+[hidden]{display:none!important}.mode-bar{display:flex;gap:8px;border-bottom:1px solid var(--line);margin-bottom:22px;padding-bottom:14px}.mode-bar button{padding:12px 20px;font-weight:bold}.mode-bar button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent);outline:0}.visual-info{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0 0 12px}.visual-info h2{font-size:28px}.visual-info p{margin:0;font-size:12px;color:var(--muted)}.scene-empty{padding:55px 20px;background:#ebe8df;text-align:center;color:var(--muted)}.visual-note{font-size:12px;color:var(--muted);max-width:520px}.visual-cta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:14px}.primary:disabled{opacity:.5;cursor:not-allowed}.scene-label{font-size:13px;line-height:1.6}.mode-hint{padding:12px;background:#e9ede6;font-size:12px;margin-bottom:18px}.mode-hint a{cursor:pointer}.stage #scene-preview{background:#f3f0e9}.stage .visual-info .small{font-size:12px}.availability{display:block;font-size:10px;font-weight:normal;color:var(--muted)}
+@media(max-width:520px){.mode-bar button{flex:1;padding:10px 6px;font-size:12px}.visual-info h2{font-size:23px}.visual-cta button{width:100%}}
 </style>
 </head>
 <body>
@@ -17,9 +20,17 @@
 <main>
 <div class="mast"><div><p class="eyebrow">Architectural mineral casting</p><h1>Colour Studio</h1></div><p>Explore form, colour and vanity proportions before developing your interior design proposal.</p></div>
 <noscript>Enable JavaScript to use the interactive planning preview.</noscript>
+<div class="mode-bar" role="group" aria-label="Studio mode"><button type="button" id="mode-visual" aria-pressed="true">Design Visualisation</button><button type="button" id="mode-layout" aria-pressed="false">Layout Planner</button></div>
 <div class="studio">
 <div>
-<section class="stage" aria-label="Design preview">
+<section class="stage" id="visual-stage" aria-label="Bathroom concept visualisation">
+<div class="visual-info"><h2 id="scene-title">Soft Bowl · Rikyu Grey</h2><p id="scene-config">Double vanity · Natural stone</p></div>
+<canvas id="scene-preview" width="1200" height="600" role="img" aria-label="AI-assisted bathroom concept visualisation"></canvas>
+<div id="scene-empty" class="scene-empty" hidden>Visualisation coming soon for this form. The Layout Planner is available now.<br><button type="button" id="open-layout" style="margin-top:16px">Open Layout Planner</button></div>
+<div class="visual-cta"><p class="visual-note">AI-assisted concept imagery, not a product photograph. The room is a fixed example; dimensions, clearances and countertop options are available in Layout Planner. Actual colours and geometry must be confirmed with physical samples and specifications.</p><button type="button" class="primary" id="download-scene" disabled>Download visual concept PNG</button></div>
+<p class="subtle" id="scene-message" aria-live="polite"></p>
+</section>
+<section class="stage" id="layout-stage" aria-label="Design preview" hidden>
 <div class="stage-head"><h2>Your vanity study</h2><small>Concept illustration · not a product render</small></div>
 <canvas id="preview" width="2400" height="1800" role="img" aria-label="Illustrated elevation and scaled plan view of your selected basin arrangement"></canvas>
 <div class="stage-footer"><p class="subtle">Screen colours are indicative. Specify using physical samples.<br>Check clearances, plumbing and installation with your designer.</p><button type="button" class="primary" id="download">Download concept PNG (2400 × 1800)</button></div>
@@ -30,13 +41,15 @@
 <fieldset><legend>Basin form</legend><div class="forms" data-group="form"><button aria-pressed="true" data-value="sb">Soft Bowl</button><button aria-pressed="false" data-value="bh">Broad Helix</button><button aria-pressed="false" data-value="so">Soft Oval</button></div></fieldset>
 <fieldset><legend>Mineral colour</legend><div class="palette" data-group="colour"><button aria-pressed="false" data-value="white"><span class="swatch" style="background:#e3dac9"></span>Mineral White</button><button aria-pressed="true" data-value="grey"><span class="swatch" style="background:#9c9982"></span>Rikyu Grey</button><button aria-pressed="false" data-value="blush"><span class="swatch" style="background:#c9a08c"></span>Mineral Blush</button></div></fieldset>
 <fieldset><legend>Vanity configuration</legend><div class="options" data-group="count"><button aria-pressed="false" data-value="1">Single basin</button><button aria-pressed="true" data-value="2">Double basin</button></div></fieldset>
-<fieldset><legend>Countertop concept finish</legend><div class="options" data-group="finish"><button aria-pressed="true" data-value="stone">Light stone</button><button aria-pressed="false" data-value="oak">Natural oak</button><button aria-pressed="false" data-value="dark">Charcoal stone</button><button aria-pressed="false" data-value="warm">Warm mineral</button></div></fieldset>
-<fieldset><legend>Countertop dimensions (mm)</legend><div class="dimension"><label>Width<input id="width" type="number" min="400" max="3000" step="10" value="1200"></label><label>Depth<input id="depth" type="number" min="300" max="1000" step="10" value="550"></label></div></fieldset>
-<fieldset><legend>Preferred clearances (mm)</legend><div class="dimension"><label>Side / between basins<input id="gap-target" type="number" min="0" max="500" step="10" value="100"></label><label>Front / back<input id="edge-target" type="number" min="0" max="300" step="10" value="50"></label></div><p class="subtle" style="margin-top:8px">Adjustable concept-planning targets, not manufacturer minima or code requirements.</p></fieldset><div class="summary" aria-live="polite"><strong id="selection">Soft Bowl · Rikyu Grey</strong><p id="spec">Ø360 × H110 mm · 2 basins</p><p class="subtle" id="spacing"></p><div class="status" id="status"></div><p class="subtle" style="margin-top:10px">For preliminary layout only; not an installation drawing.</p></div>
+<fieldset class="layout-only" hidden><legend>Countertop concept finish</legend><div class="options" data-group="finish"><button aria-pressed="true" data-value="stone">Light stone</button><button aria-pressed="false" data-value="oak">Natural oak</button><button aria-pressed="false" data-value="dark">Charcoal stone</button><button aria-pressed="false" data-value="warm">Warm mineral</button></div></fieldset>
+<fieldset class="layout-only" hidden><legend>Countertop dimensions (mm)</legend><div class="dimension"><label>Width<input id="width" type="number" min="400" max="3000" step="10" value="1200"></label><label>Depth<input id="depth" type="number" min="300" max="1000" step="10" value="550"></label></div></fieldset>
+<fieldset class="layout-only" hidden><legend>Preferred clearances (mm)</legend><div class="dimension"><label>Side / between basins<input id="gap-target" type="number" min="0" max="500" step="10" value="100"></label><label>Front / back<input id="edge-target" type="number" min="0" max="300" step="10" value="50"></label></div><p class="subtle" style="margin-top:8px">Adjustable concept-planning targets, not manufacturer minima or code requirements.</p></fieldset><div class="summary" aria-live="polite"><div id="visual-hint" class="mode-hint">Soft Bowl available in three colours, single or double. Other forms are planned.</div><strong id="selection">Soft Bowl · Rikyu Grey</strong><p id="spec">Ø360 × H110 mm · 2 basins</p><div class="layout-only" hidden><p class="subtle" id="spacing"></p><div class="status" id="status"></div><p class="subtle" style="margin-top:10px">For preliminary layout only; not an installation drawing.</p></div></div>
 </aside>
 </div>
 </main>
-<footer>VELITH® · TRIAXIS CO., LTD. &nbsp; | &nbsp; Colour Studio planning prototype · Phase 01 Rev B.1</footer>
+<footer>VELITH® · TRIAXIS CO., LTD. &nbsp; | &nbsp; Colour Studio · Phase 02 pilot</footer>
+<script src="assets/soft-bowl-single-colours.js"></script>
+<script src="assets/soft-bowl-double-colours.js"></script>
 <script>
 'use strict';
 const forms={
@@ -51,9 +64,40 @@ const referenceImages={
  bh:{white:{src:'../bh-mw-three-quarter.jpg',label:'Mineral White',kind:'existing product image'},grey:{src:'../images/velith-v6/broad-helix.webp',label:'Rikyu Grey',kind:'existing concept visualisation'}},
  so:{grey:{src:'../images/velith-v6/soft-oval.webp',label:'Rikyu Grey',kind:'existing concept visualisation'}}
 };
-const model={form:'sb',colour:'grey',count:'2',finish:'stone'};
+const model={form:'sb',colour:'grey',count:'2',finish:'stone',mode:'visual'};
 const $=id=>document.getElementById(id);
 const cv=$('preview'), ctx=cv.getContext('2d');
+const sceneCanvas=$('scene-preview'), sceneCtx=sceneCanvas.getContext('2d');
+const imageSheets={};const colourRow={white:0,grey:1,blush:2};
+function setMode(mode){model.mode=mode; const visual=mode==='visual';$('mode-visual').setAttribute('aria-pressed',String(visual));$('mode-layout').setAttribute('aria-pressed',String(!visual));$('visual-stage').hidden=!visual;$('layout-stage').hidden=visual;$('visual-hint').hidden=!visual;document.querySelectorAll('.layout-only').forEach(el=>el.hidden=visual);draw();}
+function renderVisual(){
+ if(model.mode!=='visual')return;
+ const f=forms[model.form],c=colours[model.colour],n=Number(model.count);
+ $('scene-title').textContent=f.name+' · '+c.name;
+ $('scene-config').textContent=(n===1?'Single basin':'Double vanity')+' · Light natural stone';
+ const available=model.form==='sb';
+ $('scene-empty').hidden=available;sceneCanvas.hidden=!available;$('download-scene').disabled=true;
+ $('scene-message').textContent='';
+ if(!available)return;
+ const im=imageSheets[model.count];
+ if(!im||!im.complete||!im.naturalWidth){$('scene-message').textContent='Loading concept imagery…';sceneCtx.clearRect(0,0,sceneCanvas.width,sceneCanvas.height);return;}
+ const h=Math.floor(im.naturalHeight/3),w=im.naturalWidth,idx=colourRow[model.colour];
+ sceneCanvas.width=w;sceneCanvas.height=h;
+ sceneCtx.drawImage(im,0,idx*h,w,h,0,0,w,h);
+ sceneCanvas.setAttribute('aria-label',f.name+' '+c.name+' '+(n===1?'single basin':'two identical basins')+' in an illustrative bathroom');
+ $('download-scene').disabled=false;
+}
+function downloadVisual(){
+ if(model.form!=='sb'||$('download-scene').disabled)return;
+ const out=document.createElement('canvas'); const w=sceneCanvas.width,h=sceneCanvas.height,footer=Math.round(w*.11);
+ out.width=w;out.height=h+footer;const c=out.getContext('2d');
+ c.fillStyle='#f5f2eb';c.fillRect(0,0,w,h+footer);c.drawImage(sceneCanvas,0,0);
+ c.fillStyle='#30372e';c.font=Math.round(w*.023)+'px Arial';c.fillText('VELITH®  |  Soft Bowl · '+colours[model.colour].name+'  |  '+(model.count==='1'?'Single':'Double'),Math.round(w*.025),h+Math.round(footer*.35));
+ c.font=Math.round(w*.016)+'px Arial';c.fillText('AI-assisted concept visualisation · indicative colour and form · not a product photograph',Math.round(w*.025),h+Math.round(footer*.70));
+ out.toBlob(blob=>{if(!blob)return;const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='VELITH-visual-sb-'+model.colour+'-'+model.count+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)},'image/png');
+}
+for(const n of ['1','2']){const im=new Image();imageSheets[n]=im;im.onload=renderVisual;im.onerror=()=>{if(model.mode==='visual'&&model.count===n){$('scene-message').textContent='Concept image unavailable. Open Layout Planner to continue.';$('download-scene').disabled=true;}};im.src=(n==='1'?window.VELITH_SB_SINGLE:window.VELITH_SB_DOUBLE)||('assets/soft-bowl-'+(n==='1'?'single':'double')+'-colours.webp');}
+$('mode-visual').addEventListener('click',()=>setMode('visual'));$('mode-layout').addEventListener('click',()=>setMode('layout'));$('open-layout').addEventListener('click',()=>setMode('layout'));$('download-scene').addEventListener('click',downloadVisual);
 function tone(hex,v){const n=parseInt(hex.slice(1),16),a=[n>>16,(n>>8)&255,n&255].map(x=>Math.max(0,Math.min(255,x+v)));return 'rgb('+a.join(',')+')'}
 function ellipse(x,y,rx,ry,fill,stroke){ctx.beginPath();ctx.ellipse(x,y,Math.max(1,rx),Math.max(1,ry),0,0,Math.PI*2);if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1.5;ctx.stroke()}}
 function line(x,y,x2,y2,col='#6a7065'){ctx.strokeStyle=col;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x2,y2);ctx.stroke()}
@@ -115,6 +159,7 @@ function draw(){
  dim(x,y-18,x+tw,y-18,W+' mm');dim(x-24,y,x-24,y+td,D+' mm');
  text('Clearances: '+Math.round(gap)+' mm side / between · '+Math.round(edge)+' mm front / back  |  '+(comfortable?'Meets selected targets':fits?'Below selected targets':'Footprints do not fit'),42,839,15,comfortable?'#50574d':'#754520');
  text('Preliminary design only. Screen colours are indicative; physical samples govern.',42,861,15,'#50574d');text('Verify clearances, plumbing and installation. Not an installation drawing.',42,882,15,'#50574d');
+ renderVisual();
  cv.setAttribute('aria-label',f.name+', '+c.name+', '+n+' basin layout on '+W+' by '+D+' millimetre countertop. '+(fits?'Footprints fit.':'Footprints do not fit.'));
 }
 document.querySelectorAll('[data-group]').forEach(group=>group.addEventListener('click',event=>{const btn=event.target.closest('button[data-value]');if(!btn)return;model[group.dataset.group]=btn.dataset.value;group.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));draw()}));
